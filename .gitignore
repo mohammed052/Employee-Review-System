@@ -1,0 +1,22 @@
+.env
+.env.local
+.env.*
+node_modules/
+**/node_modules/
+.next/
+**/.next/
+dist/
+build/
+coverage/
+.vscode/
+
+# Ignore Next.js build output
+Frontend/.next
+Frontend/out
+Frontend/build
+
+# Exclude macOS
+.DS_Store
+
+# Ignore gitignore itself (if desired, usually not ignored though)
+# .gitignore
